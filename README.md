@@ -13,19 +13,23 @@
 **영상 자막과 엔딩 크레딧은 `설정 → 자막 표시 → 켜기`로 설정해야 표시됩니다.**
 전편 검수가 남아 있는 공개 시험판입니다.
 
-## Android 통합 에뮬레이터 업데이트
+## Android 통합 QA2 코드 13 · 2026-12-16
 
-**[Android 통합 QA2 APK 다운로드](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-Spikeout-v0.9.apk)** · [대응 소스와 라이선스](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-Spikeout-source-v0.9.zip) · [SHA-256](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-Spikeout-SHA256SUMS.txt)
+**[Android APK 다운로드](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-code13.apk)** · [대응 소스와 라이선스](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-code13-source.zip) · [SHA-256](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-code13-SHA256SUMS.txt)
 
-**hakuX Integrated QA2**를 한 번 설치하면 령 II, 환마 귀무자, 렌타 히어로 No.1, 스파이크아웃을 실행할 수 있습니다. 네 릴리스에 같은 파일을 첨부했습니다. 파일명의 Spikeout은 이번에 추가한 수정 대상을 가리킵니다.
+중간 저장 후 캐시를 정리하는 시간을 줄였습니다. 스파이크아웃에서는 로그아웃해도 열려 있는 Xbox Live 캐시 파일 때문에 중간 저장이 막히던 문제도 고쳤습니다. 실제 게임 세이브를 기록 중일 때는 계속 중간 저장을 차단합니다.
 
-- **렌타 히어로용 QA2를 쓰고 있다면** 앱을 삭제하지 말고 업데이트하세요. 같은 패키지와 서명을 사용해 기존 설정과 세이브를 유지합니다.
+게임 중 **뒤로 가기 → Save state → 빈 슬롯**으로 저장하고 **Load state**에서 같은 슬롯을 불러오세요. 첫 저장은 캐시 복사에 몇 초 걸릴 수 있습니다. 저장이 끝날 때까지 앱을 종료하지 마세요.
+
+**hakuX Integrated QA2**를 한 번 설치하면 령 II, 환마 귀무자, 렌타 히어로 No.1, 스파이크아웃을 실행할 수 있습니다.
+
+- **기존 통합 QA2를 쓰고 있다면** 앱을 삭제하지 말고 업데이트하세요. 같은 패키지와 서명을 사용해 기존 설정과 세이브를 유지합니다.
 - **QA1, FFII QA, Spikeout KR 또는 공식 앱을 쓴다면** QA2가 별도 설치됩니다. 원래 앱의 Xbox 하드 디스크 메뉴에서 일반 세이브를 ZIP으로 내보내고 QA2로 가져오세요. 같은 슬롯은 교체되므로 먼저 백업하고, 새 앱에서 불러오기를 확인할 때까지 기존 앱을 보관하세요.
 - hakuX 1.3.0 기반 비공식 테스트판입니다. ARM64 Android 9 이상과 Vulkan 지원 GPU가 필요합니다. 기존 드라이버 설정을 유지하며 Turnip을 자동 설치하지 않습니다. 기기에 따라 별도 호환 드라이버가 필요할 수 있습니다.
 
-령 II 촬영 화면 백화, 귀무자 배경 가림, 렌타 히어로 부팅 문제와 스파이크아웃 실행 파일 로드 제한 수정을 유지했습니다. 이번에는 스파이크아웃의 동영상 대사를 양쪽으로 출력하고 트레이닝에서 캐릭터 교체 중 종료되는 문제를 수정했습니다.
+령 II 촬영 화면 백화, 귀무자 배경 가림, 렌타 히어로 부팅 문제와 스파이크아웃 실행 파일 로드 제한 수정을 유지했습니다. 스파이크아웃 동영상의 대사를 양쪽에서 들을 수 있고 트레이닝 중 캐릭터도 바꿀 수 있습니다.
 
-게임 패치와 패처는 기존 v0.81 버전을 그대로 사용하세요. 새 APK는 `1.3.0-integrated-qa2-spike09`(코드 12)입니다. APK SHA-256은 `dbb8c4066f8db8dd88ffb493caf0568d854f24218a8220e741c88247aaf567a2`입니다.
+게임 패치와 패처는 기존 v0.81 버전을 그대로 사용하세요. 이전 에뮬레이터 파일은 보관용입니다. 새 APK는 `1.3.0-integrated-qa2-savefix`(코드 13)입니다. APK SHA-256은 `2eb3a23db61df7eda73d991a3dc5581c5703041fac941ae721c6f23e4aaa9b52`입니다.
 
 ## v0.81 변경 내용
 
@@ -79,8 +83,8 @@ v0.8의 원본풍 장 제목13곳과 강화한 갈색 음영, 반각 공백10px,
 | 일본판 원본 ISO | 7,825,162,240 | `56a2def60db6ca1d4bfe0525fef72720b87719cca9dfe85d8698afc8c47968e2` |
 | v0.81 결과 XISO | 2,200,043,520 | `85e7669d6fc729f7522be0e137397f0305a44ba16d336d29b6d615a682e5a109` |
 | Windows 패처 ZIP | 13,256,568 | `a902b2630c35e70e5d7c1e9cf99d232599fcb1a0baad90ebf054b48f25c5b390` |
-| [hakuX-Integrated-QA2-Spikeout-v0.9.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-Spikeout-v0.9.apk) | 7,039,355 | `dbb8c4066f8db8dd88ffb493caf0568d854f24218a8220e741c88247aaf567a2` |
-| [hakuX-Integrated-QA2-Spikeout-source-v0.9.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-Spikeout-source-v0.9.zip) | 44,163,368 | `88e3b97901fdd953ddded09d94a134f12b5b893e5a7723901949fef6d7dc3e55` |
+| [hakuX-Integrated-QA2-code13.apk](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-code13.apk) | 7,043,451 | `2eb3a23db61df7eda73d991a3dc5581c5703041fac941ae721c6f23e4aaa9b52` |
+| [hakuX-Integrated-QA2-code13-source.zip](https://github.com/OldManCraveGuitars-bit/XBOX-Fatal-Frame-II-Crimson-Butterfly-Kr/releases/download/v0.81/hakuX-Integrated-QA2-code13-source.zip) | 44,166,844 | `dd791d0cfb473532474cc9c1b635a6b975ee20bec9a3fba9d3bad420c6a74371` |
 | 이전 QA1 APK | 7,043,451 | `354a34522c0dbb03c1abe98df209820863e99e7cc2fa3e50d49f291a5feb2819` |
 
 결과 `default.xbe`는 원본과 바이트 단위로 동일하며 SHA-256은
